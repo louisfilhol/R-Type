@@ -1,0 +1,59 @@
+# Build directories
+build/
+build-*/
+!doc/build/
+
+# CMake files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+!cmake/
+
+# Binaries
+*.exe
+*.out
+r-type_server
+r-type_client
+
+# Object files
+*.o
+*.obj
+*.lo
+*.la
+*.slo
+*.so
+*.a
+*.dll
+*.dylib
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Editor backups
+*~
+*.swp
+*.swo
+
+# Tags
+tags
+cscope.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Doxygen generated docs
+doc/doxygen/html/
+doc/doxygen/latex/
+doc/doxygen/xml/
+doc/doxygen/man/
+doc/doxygen/rtf/
+!doc/*.md
+!doc/generate_docs.sh
+
+CLAUDE.md

@@ -1,0 +1,116 @@
+{
+  "name": "Training Grounds",
+  "difficulty": 1,
+  "waveDelay": 2.5,
+  "background": "assets/backgrounds/26211.png",
+  "stageMusic": "assets/sound/music/Sketchbook 2024-10-13.ogg",
+  "bossMusic": "assets/sound/music/Sketchbook 2024-10-16.ogg",
+  "powerupSpawns": [
+    {"type": 2, "x": 1300, "y": 300, "triggerTime": 12.0},
+    {"type": 1, "x": 1300, "y": 200, "triggerTime": 20.0},
+    {"type": 4, "x": 1300, "y": 400, "triggerTime": 30.0},
+    {"type": 0, "x": 1300, "y": 250, "triggerTime": 42.0},
+    {"type": 3, "x": 1300, "y": 500, "triggerTime": 52.0},
+    {"type": 2, "x": 1300, "y": 350, "triggerTime": 62.0}
+  ],
+  "bombSpawns": [
+    {"x": 1300, "y": 360, "triggerTime": 55.0},
+    {"x": 1300, "y": 200, "triggerTime": 75.0}
+  ],
+  "waves": [
+    {
+      "delayBefore": 1.0,
+      "spawnInterval": 0.8,
+      "simultaneous": false,
+      "enemies": [
+        {"type": "basic", "x": 1300, "y": 200, "vx": -120, "vy": 0, "health": 1, "scoreValue": 100},
+        {"type": "basic", "x": 1300, "y": 360, "vx": -120, "vy": 0, "health": 1, "scoreValue": 100},
+        {"type": "basic", "x": 1300, "y": 520, "vx": -120, "vy": 0, "health": 1, "scoreValue": 100}
+      ]
+    },
+    {
+      "delayBefore": 2.0,
+      "spawnInterval": 0.6,
+      "simultaneous": false,
+      "enemies": [
+        {"type": "sine_wave", "x": 1300, "y": 180, "vx": -100, "vy": 0, "health": 1, "scoreValue": 150},
+        {"type": "sine_wave", "x": 1300, "y": 360, "vx": -100, "vy": 0, "health": 1, "scoreValue": 150},
+        {"type": "sine_wave", "x": 1300, "y": 540, "vx": -100, "vy": 0, "health": 1, "scoreValue": 150},
+        {"type": "basic", "x": 1300, "y": 270, "vx": -140, "vy": 0, "health": 1, "scoreValue": 100},
+        {"type": "basic", "x": 1300, "y": 450, "vx": -140, "vy": 0, "health": 1, "scoreValue": 100}
+      ]
+    },
+    {
+      "delayBefore": 2.5,
+      "spawnInterval": 0.5,
+      "simultaneous": false,
+      "enemies": [
+        {"type": "fast", "x": 1300, "y": 150, "vx": -200, "vy": 0, "health": 1, "scoreValue": 200},
+        {"type": "fast", "x": 1300, "y": 250, "vx": -200, "vy": 0, "health": 1, "scoreValue": 200},
+        {"type": "fast", "x": 1300, "y": 350, "vx": -200, "vy": 0, "health": 1, "scoreValue": 200},
+        {"type": "fast", "x": 1300, "y": 450, "vx": -200, "vy": 0, "health": 1, "scoreValue": 200},
+        {"type": "fast", "x": 1300, "y": 550, "vx": -200, "vy": 0, "health": 1, "scoreValue": 200}
+      ]
+    },
+    {
+      "delayBefore": 3.0,
+      "spawnInterval": 0.4,
+      "ordered": true,
+      "simultaneous": false,
+      "enemies": [
+        {"type": "shooter", "x": 1300, "y": 200, "vx": -80, "vy": 0, "health": 2, "scoreValue": 250, "spawnDelay": 0.0, "shootsAtPlayer": true, "fireRate": 2.0},
+        {"type": "basic", "x": 1300, "y": 300, "vx": -100, "vy": 0, "health": 1, "scoreValue": 100, "spawnDelay": 0.5},
+        {"type": "basic", "x": 1300, "y": 420, "vx": -100, "vy": 0, "health": 1, "scoreValue": 100, "spawnDelay": 1.0},
+        {"type": "shooter", "x": 1300, "y": 520, "vx": -80, "vy": 0, "health": 2, "scoreValue": 250, "spawnDelay": 1.5, "shootsAtPlayer": true, "fireRate": 2.0},
+        {"type": "sine_wave", "x": 1300, "y": 360, "vx": -90, "vy": 0, "health": 1, "scoreValue": 150, "spawnDelay": 2.0}
+      ]
+    },
+    {
+      "delayBefore": 2.0,
+      "spawnInterval": 0.3,
+      "simultaneous": true,
+      "enemies": [
+        {"type": "zigzag", "x": 1300, "y": 120, "vx": -110, "vy": 50, "health": 1, "scoreValue": 175},
+        {"type": "zigzag", "x": 1300, "y": 240, "vx": -110, "vy": -50, "health": 1, "scoreValue": 175},
+        {"type": "zigzag", "x": 1300, "y": 360, "vx": -110, "vy": 50, "health": 1, "scoreValue": 175},
+        {"type": "zigzag", "x": 1300, "y": 480, "vx": -110, "vy": -50, "health": 1, "scoreValue": 175},
+        {"type": "zigzag", "x": 1300, "y": 600, "vx": -110, "vy": 50, "health": 1, "scoreValue": 175}
+      ]
+    },
+    {
+      "delayBefore": 3.0,
+      "spawnInterval": 1.0,
+      "simultaneous": false,
+      "enemies": [
+        {"type": "tank", "x": 1300, "y": 360, "vx": -60, "vy": 0, "health": 5, "scoreValue": 500}
+      ]
+    }
+  ],
+  "bossSection": {
+    "enabled": true,
+    "triggerDelay": 3.0,
+    "musicChange": true,
+    "boss": {
+      "type": "boss",
+      "x": 1100,
+      "y": 360,
+      "vx": -30,
+      "vy": 0,
+      "health": 100,
+      "scoreValue": 5000,
+      "shootsAtPlayer": true,
+      "fireRate": 1.0,
+      "mechanic": "arc_shot",
+      "mechanicParams": {
+        "arcSpread": 45,
+        "bulletsPerArc": 5,
+        "arcCooldown": 2.0
+      }
+    },
+    "phases": [
+      {"phase": 1, "healthThreshold": 1.0, "pattern": "default", "moveSpeed": 40.0, "arcSpread": 30, "bulletsPerArc": 3},
+      {"phase": 2, "healthThreshold": 0.66, "pattern": "aggressive", "moveSpeed": 60.0, "arcSpread": 45, "bulletsPerArc": 5},
+      {"phase": 3, "healthThreshold": 0.33, "pattern": "desperate", "moveSpeed": 90.0, "arcSpread": 60, "bulletsPerArc": 7}
+    ]
+  }
+}
